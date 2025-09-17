@@ -1,0 +1,298 @@
+/* Import Bootstrap CSS */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Custom CSS Variables */
+:root {
+  --primary-color: #667eea;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+  --light-bg: #f8f9fa;
+  --dark-text: #212529;
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-warning: linear-gradient(135deg, #ffc107 0%, #ff8f00 100%);
+  --gradient-success: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+/* Global Styles */
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-text);
+}
+
+/* Default text should be dark */
+body {
+  color: #212529 !important;
+}
+
+/* Force all text to be dark by default, unless specifically overridden */
+body * {
+  color: #212529;
+}
+
+/* Override for specific sections with dark/gradient backgrounds */
+
+/* Sections with gradient/dark backgrounds should have white text */
+.community-section,
+.community-section *:not(.badge):not(.btn):not(.text-dark) {
+  color: #000 !important;
+}
+
+.upsell-section,
+.upsell-section *:not(.badge):not(.btn):not(.text-dark) {
+  color: #ffffff !important;
+}
+
+.upsell-section h3,
+.upsell-section h5,
+.upsell-section p,
+.upsell-section .small {
+  color: #ffffff !important;
+}
+
+.final-cta-section,
+.final-cta-section *:not(.badge):not(.btn):not(.text-dark) {
+  color: #ffffff !important;
+}
+
+.final-cta-section h1,
+.final-cta-section h4,
+.final-cta-section p {
+  color: #ffffff !important;
+}
+
+.scarcity-section,
+.scarcity-section *:not(.badge):not(.btn):not(.text-dark) {
+  color: #ffffff !important;
+}
+
+/* Ensure content inside white/light overlays has dark text */
+.bg-white.bg-opacity-10 *:not(.badge):not(.btn) {
+  color: #ffffff !important;
+}
+
+.feature-item h5,
+.feature-item p,
+.benefit-card h4,
+.benefit-card p {
+  color: #ffffff !important;
+}
+
+/* Ensure dark background sections have proper contrast */
+.bg-dark,
+.bg-dark *:not(.badge):not(.btn) {
+  color: #ffffff !important;
+}
+
+/* Ensure proper text contrast for light backgrounds */
+.bg-light,
+.bg-light *:not(.badge):not(.btn) {
+  color: #212529 !important;
+}
+
+.bg-white,
+.bg-white *:not(.badge):not(.btn) {
+  color: #212529 !important;
+}
+
+/* Special handling for microcopy and small text */
+.microcopy {
+  opacity: 0.9;
+}
+
+/* Ensure text-light utility class works properly */
+.text-light {
+  color: #f8f9fa !important;
+}
+
+/* Make sure warning text is visible on dark backgrounds */
+.text-warning {
+  color: #ffc107 !important;
+}
+
+/* Only apply white text to dark backgrounds */
+.bg-dark,
+.bg-dark *:not(.badge):not(.btn) {
+  color: white !important;
+}
+
+/* Specific text color utilities */
+.text-dark {
+  color: #212529 !important;
+}
+
+.text-white {
+  color: white !important;
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* Remove the broad gradient selector that was causing issues */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Typography */
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.section-header {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+}
+
+.microcopy {
+  font-size: 0.875rem;
+  color: var(--secondary-color);
+  font-style: italic;
+}
+
+/* Component Styles */
+.cta-button {
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.sticky-cta {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .section-header {
+    font-size: 1.5rem;
+  }
+  
+  .cta-button {
+    padding: 0.625rem 1.5rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.75rem;
+  }
+  
+  .sticky-cta {
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+/* Additional Utility Classes */
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.bg-gradient-warning {
+  background: var(--gradient-warning);
+}
+
+.bg-gradient-success {
+  background: var(--gradient-success);
+}
+
+/* CRITICAL FIX: Ensure all sections with gradient backgrounds have white text */
+[style*="linear-gradient"],
+[style*="linear-gradient"] * {
+  color: white !important;
+}
+
+/* Exception for buttons and badges which should keep their own colors */
+[style*="linear-gradient"] .btn,
+[style*="linear-gradient"] .badge,
+[style*="linear-gradient"] .text-dark {
+  color: inherit !important;
+}
+
+/* Ensure yellow/warning text is visible on gradients */
+[style*="linear-gradient"] .text-warning {
+  color: #ffc107 !important;
+}
+
+/* Ensure proper visibility for semi-transparent overlays */
+.bg-white.bg-opacity-10 h3,
+.bg-white.bg-opacity-10 h4,
+.bg-white.bg-opacity-10 h5,
+.bg-white.bg-opacity-10 p,
+.bg-white.bg-opacity-10 .small {
+  color: white !important;
+}
+
+.shadow-vibrant {
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+}
+
+.border-gradient {
+  border: 2px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              var(--gradient-primary) border-box;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gradient-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}

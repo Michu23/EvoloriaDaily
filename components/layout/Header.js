@@ -2,9 +2,9 @@ import Link from 'next/link'
 
 export default function Header() {
   return (
-    <header className="navbar navbar-expand-lg navbar-light bg-light">
+    <header className="navbar navbar-expand-lg navbar-dark" style={{background: 'var(--dark-bg)', borderBottom: '1px solid rgba(255,255,255,0.1)'}}>
       <div className="container">
-        <Link href="/" className="navbar-brand fw-bold">
+        <Link href="/" className="navbar-brand fw-bold text-white">
           EvoloriaDaily
         </Link>
         <button 

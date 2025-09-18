@@ -72,7 +72,7 @@
 
 .solution-callout {
   background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
-  color: white;
+  color: white !important;
   padding: 2rem;
   border-radius: 1rem;
   text-align: center;
@@ -81,44 +81,55 @@
   box-shadow: 0 8px 32px rgba(255, 107, 107, 0.3);
 }
 
-/* Problem Section - Light background, dark text */
+.solution-callout * {
+  color: white !important;
+}
+
+/* Problem Section - Dark background, light text */
+.problem-section {
+  background: var(--dark-bg) !important;
+}
+
 .problem-section,
 .problem-section *:not(.badge):not(.btn) {
-  color: #212529 !important;
+  color: var(--dark-text) !important;
 }
 
 .problem-section .text-danger {
-  color: #dc3545 !important;
+  color: #ef4444 !important;
 }
 
 .problem-section .text-success {
-  color: #28a745 !important;
+  color: #10b981 !important;
 }
 
 .problem-section .text-muted {
-  color: #6c757d !important;
+  color: var(--muted-text) !important;
 }
 
 .problem-item {
+  background: var(--card-bg) !important;
+  border: 1px solid rgba(255,255,255,0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .problem-item,
 .problem-item *:not(.badge):not(.btn) {
-  color: #212529 !important;
+  color: var(--dark-text) !important;
 }
 
 .problem-item .text-danger {
-  color: #dc3545 !important;
+  color: #ef4444 !important;
 }
 
 .problem-item .text-muted {
-  color: #6c757d !important;
+  color: var(--muted-text) !important;
 }
 
 .problem-item:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2) !important;
+  border-color: rgba(102, 126, 234, 0.3);
 }
 
 /* Community Section - Dark gradient background, white text */
@@ -177,21 +188,26 @@
   }
 }
 
-/* Risk Reversal Section - Light background, dark text */
+/* Risk Reversal Section - Dark background, light text */
+.risk-reversal-section {
+  background: var(--dark-bg) !important;
+}
+
 .risk-reversal-section,
 .risk-reversal-section *:not(.badge):not(.btn) {
-  color: #212529 !important;
+  color: var(--dark-text) !important;
 }
 
 .risk-reversal-section .text-success {
-  color: #28a745 !important;
+  color: #10b981 !important;
 }
 
 .risk-reversal-section .text-muted {
-  color: #6c757d !important;
+  color: var(--muted-text) !important;
 }
 
 .guarantee-box {
+  background: var(--card-bg) !important;
   border: 3px solid var(--success-color);
   position: relative;
   overflow: hidden;
@@ -199,7 +215,7 @@
 
 .guarantee-box,
 .guarantee-box *:not(.badge):not(.btn) {
-  color: #212529 !important;
+  color: var(--dark-text) !important;
 }
 
 .guarantee-box::before {

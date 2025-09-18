@@ -54,8 +54,8 @@ export default function CommunitySection() {
                   <div className="row">
                     <div className="col-4">
                       <div className="stat-item">
-                        <h3 className="text-warning">1,000+</h3>
-                        <p className="small">Active Members</p>
+                        <h3 className="text-warning">$1000+</h3>
+                        <p className="small">Potential</p>
                       </div>
                     </div>
                     <div className="col-4">

@@ -10,7 +10,7 @@ export default function HeroSection() {
             ⚡ <span className="text-primary">EvoloriaDaily</span> – For Daily Evolving Digital Products
           </h1>
           <p className="lead mb-4 fs-3">
-            A One-Stop Vault for Templates, Prompts, B-Rolls & Digital Resources.
+            A One-Stop Vault for Templates, Prompts, B-Rolls & Digital Products.
             <br />
             <strong>New Drops Every Week. Built Together with Our Community.</strong>
           </p>

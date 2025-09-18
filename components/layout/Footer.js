@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="bg-dark text-light py-4 mt-5">
+    <footer className="py-4 mt-5" style={{background: 'var(--darker-bg)', borderTop: '1px solid rgba(255,255,255,0.1)'}}>
       <div className="container">
         <div className="row">
           <div className="col-md-6">

@@ -54,11 +54,9 @@ export default function RiskReversalSection() {
             <div className="trust-logos">
               <p className="text-muted mb-3">Secure payments powered by:</p>
               <div className="d-flex justify-content-center align-items-center gap-4">
+
                 <div className="trust-logo">
-                  <span className="badge bg-primary p-2">🔒 Stripe</span>
-                </div>
-                <div className="trust-logo">
-                  <span className="badge bg-info p-2">💳 RazorPay</span>
+                  <span className="badge bg-info p-2">💳 Cashfree</span>
                 </div>
                 <div className="trust-logo">
                   <span className="badge bg-success p-2">🛡️ SSL Secured</span>

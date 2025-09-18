@@ -7,7 +7,7 @@ export default function ProblemSection() {
       <div className="row">
         <div className="col-lg-10 mx-auto text-center">
           <h2 className="section-header mb-5">
-            😩 Struggling to Find the Right Digital Resources Every Week?
+            😩 Struggling to Find the Right Digital Products Every Week?
           </h2>
           
           <div className="row mb-5">
@@ -43,15 +43,15 @@ export default function ProblemSection() {
             <div className="row">
               <div className="col-md-6 mb-3">
                 <ul className="feature-list text-start">
-                  <li>✅ Canva templates</li>
-                  <li>✅ Shopify themes</li>
-                  <li>✅ AI prompts</li>
+                  <li>Tiktok Viral Reels</li>
+                  <li>Car Reels</li>
+                  <li>AI prompts</li>
                 </ul>
               </div>
               <div className="col-md-6 mb-3">
                 <ul className="feature-list text-start">
-                  <li>✅ B-rolls & reels</li>
-                  <li>✅ And NEW resources every week, voted by YOU</li>
+                  <li>Aesthetic reels</li>
+                  <li>And NEW resources every week, voted by YOU</li>
                 </ul>
               </div>
             </div>

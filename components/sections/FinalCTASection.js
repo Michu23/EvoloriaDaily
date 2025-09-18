@@ -52,6 +52,8 @@ export default function FinalCTASection() {
               variant="warning"
               size="large"
               className="px-4 py-3 fs-5 fw-bold massive-button"
+              isPaymentButton={true}
+              amount={49}
             />
           </div>
           

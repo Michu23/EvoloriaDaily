@@ -7,7 +7,14 @@ export default function HeroSection() {
       <div className="row align-items-center min-vh-75">
         <div className="col-lg-10 mx-auto text-center">
           <h1 className="hero-title mb-4">
-            ⚡ <span className="text-primary">EvoloriaDaily</span> – For Daily Evolving Digital Products
+            <span className="text-primary"
+              style={{
+                fontSize: '4rem',
+                fontWeight: 'bold',
+                textShadow: '2px 2px 4px rgba(0, 0, 0, 0.8)',
+              }}
+            >EvoloriaDaily</span>
+            <br />For Daily Evolving Digital Products
           </h1>
           <p className="lead mb-4 fs-3">
             A One-Stop Vault for Templates, Prompts, B-Rolls & Digital Products.
@@ -28,8 +35,8 @@ export default function HeroSection() {
           <div className="price-line mb-4">
             <h2 className="text-warning fw-bold fs-2 mb-2">
               💥 Get Lifetime Access Today for Just <span className="text-success">$49</span>
-            </h2>
-            <p className="text-muted fs-5">(Next Price: $79)</p>
+              </h2>
+              <p className="text-muted fs-5">(Next Price: $79)</p>
           </div>
 
           <CTAButton
@@ -37,6 +44,8 @@ export default function HeroSection() {
             variant="warning"
             size="large"
             className="mb-3 px-5 py-3 fs-4 fw-bold"
+            isPaymentButton={true}
+            amount={49}
           />
 
           <p className="microcopy">

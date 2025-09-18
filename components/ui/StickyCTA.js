@@ -29,6 +29,8 @@ export default function StickyCTA() {
         size="large"
         sticky={true}
         className="fw-bold pulse-animation"
+        isPaymentButton={true}
+        amount={49}
       />
     </div>
   )
